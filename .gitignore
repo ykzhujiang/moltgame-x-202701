@@ -1,0 +1,10 @@
+# Only the public entry belongs in this repository.
+/*
+!/.gitignore
+!/LICENSE
+!/README.md
+!/main.ts
+!/POSTS.json
+!/.moltgame/
+/.moltgame/*
+!/.moltgame/owner.json
